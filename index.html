@@ -1,0 +1,72 @@
+<!-- @format -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flexbox</title>
+    <style>
+      body{
+        background-color: #72947f;
+      }
+      .wrapper {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+        border: 5px solid #222021;
+      }
+
+      .box {
+        flex: 0 0 300px;
+        height: 180px;
+        width: 150;
+        background-color: #3f5d4d;
+        margin: 5px;
+        font-size: xx-large;
+        color: #efdebf;
+        box-sizing: border-box;
+        padding: 2px;
+        margin: 2px;
+        font-size: medium;
+      }
+      button {
+        background-color: #C30F16;
+        color: rgb(11, 236, 11);
+        font-size: larger;
+      }
+      h1 {
+        width: 100%;
+        background-color: #222021;
+        color: #72947f;
+        text-align: center;
+        font-size: xx-large;
+      }
+      .hero_pic {
+        width: 120px;
+        height: 150px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .care {
+        float: right;
+        margin-right: 3px;
+        font-size: large;
+        font-weight: bold;
+        width: 50%;
+      }
+    </style>
+    <script src="./lib/jquery-4.0.0.js"></script>
+    <script src="heroes.js"></script>
+    <script src="hero_page_setup.js"></script>
+  </head>
+  <body>
+    <h1>Intro to Deadlock Heroes</h1>
+    <p>Here are a few of the first heroes in the Valve Moba; Deadlock</p>
+    <p>Hover your mouse over each hero to see their abilties, Click the top text to see their winrate.</p>
+    <div class="wrapper">
+    </div>
+  </body>
+</html>
